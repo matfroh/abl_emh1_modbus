@@ -1,0 +1,25 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet"
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "invalid_auth": "Ungültige Zugangsdaten",
+            "unknown": "Unerwarteter Fehler"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "name": "Name",
+                    "port": "Serielle Schnittstelle oder TCP/IP-Host mit Port (meist /dev/ttyUSB0 oder 192.168.1.100:502)",
+                    "slave": "Slave-ID (meist 1)",
+                    "baudrate": "Baudrate (meist 38400)"
+                },
+                "data_description": {},
+                "description": "Richte die Modbus-Verbindung deiner Ladestation ein.",
+                "title": "Modbus für die Ladestation"
+            }
+        }
+    }
+}
